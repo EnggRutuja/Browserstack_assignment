@@ -1,0 +1,15 @@
+userName: "rutujapednekar_AVNwfH"
+accessKey: "8xxYFF5BePtiyajzjSqH"
+
+framework: python
+
+platforms:
+  - os: Windows
+    osVersion: 10
+    browserName: Chrome
+    browserVersion: latest
+
+parallelsPerPlatform: 1
+
+run_settings:
+  testSuite: "main.py"
